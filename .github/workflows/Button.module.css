@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Design tokens sourced from Kumato Design System (Figma), node 7071:37396.
+   Pulled live via the Figma MCP (get_variable_defs), not hardcoded from memory.
+
+   FLAG — mode inconsistency observed during extraction:
+   A few variables resolved to different values depending on whether they
+   were read via get_variable_defs (page-level, appears to default to a
+   dark-mode context) vs. the value actually baked into the rendered CTA
+   instances (light-mode-looking values). This looks like an unresolved
+   light/dark mode mismatch in the file rather than a code decision, so it's
+   flagged here rather than silently picked:
+
+     Foreground/Inverted Primary          get_variable_defs: #f3f3f3   |  baked into instance: #171c20
+     Foreground/Primary                   get_variable_defs: #171c20  |  baked into instance: #f3f3f3
+     Background/Button/Tertiary/Default   get_variable_defs: #e1e6e9  |  baked into instance: rgba(255,255,255,0.10)
+
+   Values below use the "baked into instance" column (what actually renders
+   today). Please confirm the intended mode with design, and swap these once
+   Figma variables are code-connected — see design-system-conventions skill.
+   ========================================================================== */
+
+:root {
+  /* Background/Button/Primary/Default */
+  --color-background-button-primary-default: var(--rt-background-button-primary-default);
+  /* Background/Button/Secondary/Default */
+  --color-background-button-secondary-default: var(--rt-background-button-secondary-default);
+  /* Background/Button/Tertiary/Default -- see mode flag above */
+  --color-background-button-tertiary-default: var(--rt-background-button-tertiary-default);
+  /* Borders/Button */
+  --color-borders-button: var(--rt-borders-button);
+  /* neutral.400 -- disabled background */
+  --color-neutral-400: var(--rt-foreground-secondary);
+  /* neutral.500 -- disabled text */
+  --color-neutral-500: var(--rt-foreground-tertiary);
+  /* Foreground/Primary -- see mode flag above */
+  --color-foreground-primary: var(--rt-foreground-primary);
+  /* Foreground/Inverted Primary -- see mode flag above */
+  --color-foreground-inverted-primary: var(--rt-foreground-inverted-primary);
+
+  /* Button Large / Button Small typography */
+  --font-family-button: var(--rt-font-family-label);
+  --font-size-button-large: 16px;
+  --font-size-button-small: 14px;
+  --line-height-button: 20px;
+  --letter-spacing-button: 0.2px;
+
+  --radius-button-small: 20px;
+  --radius-button-large: 32px;
+  --spacing-button-small-x: 16px;
+  --spacing-button-small-y: 10px;
+  --spacing-button-large-x: 24px;
+  --spacing-button-large-y: 16px;
+  --gap-button-icon: 8px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-button-icon);
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-button);
+  font-weight: 400;
+  line-height: var(--line-height-button);
+  letter-spacing: var(--letter-spacing-button);
+  white-space: nowrap;
+  text-align: center;
+  background: transparent;
+  transition: background-color 120ms ease, border-color 120ms ease, opacity 120ms ease;
+}
+
+.size-small {
+  font-size: var(--font-size-button-small);
+  padding: var(--spacing-button-small-y) var(--spacing-button-small-x);
+  border-radius: var(--radius-button-small);
+}
+
+.size-large {
+  font-size: var(--font-size-button-large);
+  padding: var(--spacing-button-large-y) var(--spacing-button-large-x);
+  border-radius: var(--radius-button-large);
+}
+
+.type-primary {
+  background-color: var(--color-background-button-primary-default);
+  color: var(--color-foreground-inverted-primary);
+}
+
+.type-secondary {
+  background-color: var(--color-background-button-secondary-default);
+  border: 1px solid var(--color-borders-button);
+  color: var(--color-foreground-primary);
+}
+
+.type-tertiary {
+  background-color: var(--color-background-button-tertiary-default);
+  color: var(--color-foreground-primary);
+}
+
+.type-text {
+  background-color: transparent;
+  color: var(--color-foreground-primary);
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Figma's "type=default" only ever appears paired with state="disabled" --
+   it's the generic disabled treatment, not a distinct visual style. */
+.type-default {
+  background-color: var(--color-neutral-400);
+  color: var(--color-neutral-500);
+}
+
+.is-disabled,
+.button:disabled {
+  cursor: not-allowed;
+  background-color: var(--color-neutral-400);
+  color: var(--color-neutral-500);
+  border-color: var(--color-neutral-400);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.label {
+  display: inline-block;
+}

@@ -1,0 +1,105 @@
+/* Design tokens sourced from Kumato Design System (Figma), node 11809:217039. */
+
+:root {
+  --color-background-primary: var(--rt-background-primary);
+  --color-background-secondary: var(--rt-background-secondary);
+  --color-foreground-interactive-default: var(--rt-foreground-interactive-default);
+  --color-foreground-tertiary: var(--rt-foreground-tertiary);
+  --color-grid-label: #9747ff;
+  --font-family-link: var(--rt-font-family-label);
+  --font-family-grid-label: var(--rt-font-family-mono);
+  --font-size-link: 14px;
+  --line-height-link: 20px;
+  --letter-spacing-link: 0.2px;
+  --spacing-link-icon: 8px;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-link-icon);
+  min-width: 0;
+  color: var(--color-foreground-interactive-default);
+  font-family: var(--font-family-link);
+  font-size: var(--font-size-link);
+  font-weight: 400;
+  line-height: var(--line-height-link);
+  letter-spacing: var(--letter-spacing-link);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.align-left {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.align-center {
+  justify-content: center;
+  text-align: center;
+}
+
+.align-right {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.disabled {
+  color: var(--color-foreground-tertiary);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.disabled:hover {
+  text-decoration: none;
+}
+
+.label {
+  display: inline-block;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+.specimen {
+  display: grid;
+  grid-template-columns: 96px repeat(3, 72px);
+  grid-template-rows: 32px repeat(3, 50px);
+  align-items: center;
+  width: max-content;
+  padding: 28px 36px 34px;
+  border: 1px dashed var(--color-grid-label);
+  border-radius: 5px;
+  background: var(--color-background-secondary);
+  color: var(--color-grid-label);
+  font-family: var(--font-family-grid-label);
+  font-size: 13px;
+}
+
+.specimenLabel {
+  color: var(--color-grid-label);
+  font-family: var(--font-family-grid-label);
+  font-size: 13px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.cell {
+  display: flex;
+  min-width: 56px;
+}

@@ -1,0 +1,147 @@
+/* Generated from RT Brand Foundations export.json.
+   Native Swatches are resolved through Primitives so components can consume
+   semantic variables directly. App mode is the default for these dark previews. */
+
+@font-face {
+  font-family: 'RT Franklin Gothic Book';
+  src: url('/fonts/franklin-gothic-book-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RT Franklin Gothic Medium';
+  src: url('/fonts/franklin-gothic-medium-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root,
+[data-rt-mode='app'] {
+  --rt-foreground-primary: #f3f3f3;
+  --rt-foreground-secondary: #999ea3;
+  --rt-foreground-tertiary: #62686f;
+  --rt-foreground-inverted-primary: #171c20;
+  --rt-foreground-inverted-secondary: #252d34;
+  --rt-foreground-line: rgba(255, 255, 255, 0.1);
+  --rt-foreground-interactive-default: #94b5f9;
+  --rt-foreground-interactive-hover: #6190f7;
+  --rt-foreground-system-accessibility: #3976dc;
+  --rt-foreground-system-warning: #ffb600;
+  --rt-foreground-system-error: #fb684b;
+  --rt-foreground-system-success: #0a9f7d;
+  --rt-background-primary: #000000;
+  --rt-background-secondary: #171c20;
+  --rt-background-tertiary: #252d34;
+  --rt-background-inverted: #f3f3f3;
+  --rt-background-button-primary-default: #f3f3f3;
+  --rt-background-button-primary-hover: #e1e6e9;
+  --rt-background-button-secondary-default: rgba(255, 255, 255, 0);
+  --rt-background-button-secondary-hover: #e1e6e9;
+  --rt-background-button-tertiary-default: rgba(255, 255, 255, 0.1);
+  --rt-background-button-tertiary-hover: #e1e6e9;
+  --rt-background-segmented-control-container-background: #171c20;
+  --rt-background-segmented-control-selected-background: #f3f3f3;
+  --rt-background-segmented-control-selected-border: #cccfd2;
+  --rt-background-segmented-control-unselected-background: rgba(255, 255, 255, 0);
+  --rt-background-brand-rt: #fa320a;
+  --rt-background-brand-peacock: #fccc12;
+  --rt-background-brand-fandango-primary: #3478c1;
+  --rt-background-brand-fandango-secondary: #ff7300;
+  --rt-background-brand-netflix: #171c20;
+  --rt-background-brand-max: #002be7;
+  --rt-background-brand-showtime: #ed1c24;
+  --rt-background-brand-disney: #101c50;
+  --rt-background-brand-amc: #6debe5;
+  --rt-background-brand-appletv: #000000;
+  --rt-background-brand-paramount: #0064ff;
+  --rt-background-brand-primevideo: #4ca0f8;
+  --rt-background-overlay-primary: rgba(0, 0, 0, 0.8);
+  --rt-background-overlay-secondary: rgba(0, 0, 0, 0.6);
+  --rt-background-overlay-inverted: rgba(255, 255, 255, 0.1);
+  --rt-background-tab-selected: rgba(255, 255, 255, 0.8);
+  --rt-background-tab-unselected: #333e48;
+  --rt-borders-image: rgba(255, 255, 255, 0.2);
+  --rt-borders-panel: #333e48;
+  --rt-borders-button: #f3f3f3;
+}
+
+[data-rt-mode='web'] {
+  --rt-foreground-primary: #171c20;
+  --rt-foreground-secondary: #333e48;
+  --rt-foreground-tertiary: #62686f;
+  --rt-foreground-inverted-primary: #f3f3f3;
+  --rt-foreground-inverted-secondary: #999ea3;
+  --rt-foreground-line: rgba(0, 0, 0, 0.1);
+  --rt-foreground-interactive-default: #326af6;
+  --rt-foreground-interactive-hover: #1f4dc8;
+  --rt-foreground-system-accessibility: #3976dc;
+  --rt-foreground-system-warning: #ffb600;
+  --rt-foreground-system-error: #e12d09;
+  --rt-foreground-system-success: #0a9f7d;
+  --rt-background-primary: #ffffff;
+  --rt-background-secondary: #f3f3f3;
+  --rt-background-tertiary: #cccfd2;
+  --rt-background-inverted: #171c20;
+  --rt-background-button-primary-default: #171c20;
+  --rt-background-button-primary-hover: #252d34;
+  --rt-background-button-secondary-default: rgba(0, 0, 0, 0);
+  --rt-background-button-secondary-hover: #252d34;
+  --rt-background-button-tertiary-default: #e1e6e9;
+  --rt-background-button-tertiary-hover: #252d34;
+  --rt-background-segmented-control-container-background: #f3f3f3;
+  --rt-background-segmented-control-selected-background: #ffffff;
+  --rt-background-segmented-control-selected-border: #e1e6e9;
+  --rt-background-segmented-control-unselected-background: rgba(255, 255, 255, 0);
+  --rt-background-brand-rt: #fa320a;
+  --rt-background-brand-peacock: #fccc12;
+  --rt-background-brand-fandango-primary: #3478c1;
+  --rt-background-brand-fandango-secondary: #ff7300;
+  --rt-background-brand-netflix: #171c20;
+  --rt-background-brand-max: #002be7;
+  --rt-background-brand-showtime: #ed1c24;
+  --rt-background-brand-disney: #101c50;
+  --rt-background-brand-amc: #6debe5;
+  --rt-background-brand-appletv: #000000;
+  --rt-background-brand-paramount: #0064ff;
+  --rt-background-brand-primevideo: #4ca0f8;
+  --rt-background-overlay-primary: rgba(255, 255, 255, 0.8);
+  --rt-background-overlay-secondary: rgba(255, 255, 255, 0.6);
+  --rt-background-overlay-inverted: rgba(0, 0, 0, 0.1);
+  --rt-background-tab-selected: #252d34;
+  --rt-background-tab-unselected: #f3f3f3;
+  --rt-borders-image: rgba(0, 0, 0, 0.2);
+  --rt-borders-panel: #e1e6e9;
+  --rt-borders-button: #cccfd2;
+}
+
+:root {
+  --rt-font-family-heading: 'RT Franklin Gothic Medium', 'Franklin Gothic Medium', sans-serif;
+  --rt-font-family-label: 'RT Franklin Gothic Medium', 'Franklin Gothic Medium', sans-serif;
+  --rt-font-family-body: 'RT Franklin Gothic Book', 'Franklin Gothic Book', sans-serif;
+  --rt-font-family-mono: 'Space Mono', monospace;
+  --rt-spacing-2: 2px;
+  --rt-spacing-4: 4px;
+  --rt-spacing-8: 8px;
+  --rt-spacing-10: 10px;
+  --rt-spacing-12: 12px;
+  --rt-spacing-16: 16px;
+  --rt-spacing-20: 20px;
+  --rt-spacing-24: 24px;
+  --rt-spacing-32: 32px;
+  --rt-spacing-40: 40px;
+  --rt-spacing-48: 48px;
+  --rt-spacing-64: 64px;
+  --rt-spacing-72: 72px;
+  --rt-spacing-80: 80px;
+  --rt-spacing-96: 96px;
+  --rt-radius-8: 8px;
+  --rt-radius-10: 10px;
+  --rt-radius-12: 12px;
+  --rt-radius-16: 16px;
+  --rt-radius-20: 20px;
+  --rt-radius-24: 24px;
+  --rt-radius-pill: 62.5px;
+}
